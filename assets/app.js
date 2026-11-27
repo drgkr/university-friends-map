@@ -11,6 +11,8 @@ const elements = {
 
 const escapeHtml = value => String(value ?? '').replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
 const initials = name => name.split(/\s+/).map(part => part[0]).slice(0, 2).join('').toUpperCase();
+const hasLocation = friend => Number.isFinite(friend.latitude) && Number.isFinite(friend.longitude);
+const placeText = friend => [friend.city, friend.country].filter(Boolean).join(', ') || 'Location not yet added';
 const avatar = friend => friend.photo
   ? `<span class="avatar"><img src="${escapeHtml(friend.photo)}" alt="" loading="lazy" onerror="this.parentElement.textContent='${initials(friend.name)}'"></span>`
   : `<span class="avatar" aria-hidden="true">${initials(friend.name)}</span>`;
@@ -22,16 +24,19 @@ function specialtyTone(specialty) {
 }
 
 function popup(friend) {
-  return `<article class="popup"><div class="popup-top">${avatar(friend)}<div><h3>${escapeHtml(friend.name)}</h3><p class="friend-role">${escapeHtml(friend.specialty)}</p></div></div><p>⌖ ${escapeHtml(friend.city)}, ${escapeHtml(friend.country)}</p>${friend.note ? `<p>${escapeHtml(friend.note)}</p>` : ''}</article>`;
+  return `<article class="popup"><div class="popup-top">${avatar(friend)}<div><h3>${escapeHtml(friend.name)}</h3><p class="friend-role">${escapeHtml(friend.specialty)}</p></div></div><p>⌖ ${escapeHtml(placeText(friend))}</p>${friend.note ? `<p>${escapeHtml(friend.note)}</p>` : ''}</article>`;
 }
 
 function friendCard(friend) {
-  return `<button class="friend-card" type="button" data-id="${escapeHtml(friend.id)}" aria-label="Show ${escapeHtml(friend.name)} on map">${avatar(friend)}<span class="friend-info"><h3>${escapeHtml(friend.name)}</h3><p class="friend-role">${escapeHtml(friend.specialty)}</p><p class="friend-place">⌖ ${escapeHtml(friend.city)}, ${escapeHtml(friend.country)}</p></span><span class="card-arrow" aria-hidden="true">›</span></button>`;
+  const content = `${avatar(friend)}<span class="friend-info"><h3>${escapeHtml(friend.name)}</h3><p class="friend-role">${escapeHtml(friend.specialty)}</p><p class="friend-place">⌖ ${escapeHtml(placeText(friend))}</p></span>`;
+  return hasLocation(friend)
+    ? `<button class="friend-card" type="button" data-id="${escapeHtml(friend.id)}" aria-label="Show ${escapeHtml(friend.name)} on map">${content}<span class="card-arrow" aria-hidden="true">›</span></button>`
+    : `<article class="friend-card is-unmapped">${content}</article>`;
 }
 
 function offsetLocations(friends) {
   const groups = new Map();
-  friends.forEach(friend => {
+  friends.filter(hasLocation).forEach(friend => {
     const key = `${friend.latitude}|${friend.longitude}`;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(friend);
@@ -47,10 +52,11 @@ function offsetLocations(friends) {
 }
 
 function toGeoJSON(friends) {
-  const positions = offsetLocations(friends);
+  const mappedFriends = friends.filter(hasLocation);
+  const positions = offsetLocations(mappedFriends);
   return {
     type: 'FeatureCollection',
-    features: friends.map(friend => ({
+    features: mappedFriends.map(friend => ({
       type: 'Feature', geometry: { type: 'Point', coordinates: positions.get(friend.id) },
       properties: { id: friend.id, name: friend.name, initials: initials(friend.name), specialty: friend.specialty, tone: specialtyTone(friend.specialty) }
     }))
@@ -124,9 +130,10 @@ function initialiseMap() {
 }
 
 function boundsFor(friends) {
-  if (!friends.length) return null;
+  const mappedFriends = friends.filter(hasLocation);
+  if (!mappedFriends.length) return null;
   const bounds = new maplibregl.LngLatBounds();
-  friends.forEach(friend => bounds.extend([friend.longitude, friend.latitude]));
+  mappedFriends.forEach(friend => bounds.extend([friend.longitude, friend.latitude]));
   return bounds;
 }
 
@@ -174,7 +181,7 @@ function render() {
 
 function showFriend(id) {
   const friend = state.friends.find(item => item.id === id);
-  if (!friend || !state.mapLoaded) return;
+  if (!friend || !hasLocation(friend) || !state.mapLoaded) return;
   if (window.innerWidth < 901) document.querySelector('.map-panel').scrollIntoView({ behavior: 'smooth', block: 'center' });
   const position = offsetLocations(state.friends).get(friend.id);
   state.map.flyTo({ center: position, zoom: 10, duration: 900, essential: true });
@@ -185,13 +192,13 @@ function clearFilters() { elements.search.value = ''; elements.specialty.value =
 
 async function start() {
   try {
-    const response = await fetch('data/friends.json?v=4'); if (!response.ok) throw new Error();
+    const response = await fetch('data/friends.json?v=5'); if (!response.ok) throw new Error();
     state.friends = await response.json(); state.filtered = state.friends;
-    fillSelect(elements.specialty, state.friends.map(friend => friend.specialty));
-    fillSelect(elements.country, state.friends.map(friend => friend.country));
+    fillSelect(elements.specialty, state.friends.map(friend => friend.specialty).filter(Boolean));
+    fillSelect(elements.country, state.friends.map(friend => friend.country).filter(Boolean));
     document.querySelector('#friend-count').textContent = state.friends.length;
-    document.querySelector('#city-count').textContent = new Set(state.friends.map(friend => `${friend.city}|${friend.country}`)).size;
-    document.querySelector('#country-count').textContent = new Set(state.friends.map(friend => friend.country)).size;
+    document.querySelector('#city-count').textContent = new Set(state.friends.filter(friend => friend.city).map(friend => `${friend.city}|${friend.country}`)).size;
+    document.querySelector('#country-count').textContent = new Set(state.friends.map(friend => friend.country).filter(Boolean)).size;
     render(); initialiseMap();
   } catch {
     elements.error.hidden = false;
