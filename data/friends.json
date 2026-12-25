@@ -15,9 +15,10 @@
     "specialty": "Ophthalmology",
     "city": "Madurai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 9.9252,
+    "longitude": 78.1198,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "akila-r",
@@ -25,9 +26,10 @@
     "specialty": "Anaesthesia",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "amita-rao-n",
@@ -45,9 +47,10 @@
     "specialty": "Not specified",
     "city": "Orlando",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 28.5383,
+    "longitude": -81.3792,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "anand-h",
@@ -65,9 +68,10 @@
     "specialty": "General Surgery",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "anbaracy-v",
@@ -75,9 +79,10 @@
     "specialty": "Physiology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "anbarasu-gowtham",
@@ -85,9 +90,10 @@
     "specialty": "General Practice",
     "city": "Perth",
     "country": "Australia",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": -31.9523,
+    "longitude": 115.8613,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "andrew-pope-thompson",
@@ -95,9 +101,10 @@
     "specialty": "Paediatrics",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "anitha",
@@ -115,9 +122,10 @@
     "specialty": "Spine surgery",
     "city": "Los Angeles",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 34.0522,
+    "longitude": -118.2437,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "anupama",
@@ -135,9 +143,10 @@
     "specialty": "Gastroenterology",
     "city": "Atlanta",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 33.749,
+    "longitude": -84.388,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "anuradha",
@@ -155,9 +164,10 @@
     "specialty": "Internal Medicine",
     "city": "Sacramento",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 38.5816,
+    "longitude": -121.4944,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "anuradha-s",
@@ -165,9 +175,10 @@
     "specialty": "Internal Medicine",
     "city": "San Francisco",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 37.7749,
+    "longitude": -122.4194,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "arivalagan",
@@ -235,9 +246,10 @@
     "specialty": "Not specified",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "babu",
@@ -255,9 +267,10 @@
     "specialty": "Intensive Care",
     "city": "Canberra",
     "country": "Australia",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": -35.2809,
+    "longitude": 149.13,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "bama-s",
@@ -285,9 +298,10 @@
     "specialty": "Cardiology",
     "city": "New York",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 40.7128,
+    "longitude": -74.006,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "bindu",
@@ -315,9 +329,10 @@
     "specialty": "Not specified",
     "city": "Nagercoil",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 8.1833,
+    "longitude": 77.4119,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "chitra-r",
@@ -375,9 +390,10 @@
     "specialty": "Not specified",
     "city": "Lincoln",
     "country": "United Kingdom",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 53.2307,
+    "longitude": -0.5406,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "ganesh-g",
@@ -425,9 +441,10 @@
     "specialty": "General Practice",
     "city": "Vellore",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 12.9165,
+    "longitude": 79.1325,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "george-thomas",
@@ -465,9 +482,10 @@
     "specialty": "Orthopaedics",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "gurumani-s",
@@ -475,9 +493,10 @@
     "specialty": "ENT",
     "city": "Port Blair",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 11.6234,
+    "longitude": 92.7265,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "harishkumar-s",
@@ -485,9 +504,10 @@
     "specialty": "Radiology",
     "city": "Coimbatore",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 11.0168,
+    "longitude": 76.9558,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "hemalatha-n",
@@ -505,9 +525,10 @@
     "specialty": "Internal Medicine",
     "city": "Bengaluru",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "jaganath-p-g",
@@ -515,9 +536,10 @@
     "specialty": "Orthopedics",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "jaiganesh",
@@ -545,9 +567,10 @@
     "specialty": "Obstetrics & Gynaecology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "jellsingh",
@@ -575,9 +598,10 @@
     "specialty": "Cosmetology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "kalaimaran",
@@ -585,9 +609,10 @@
     "specialty": "Paediatrics",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "kalpana-l",
@@ -666,9 +691,10 @@
     "specialty": "Family Medicine",
     "city": "Singapore",
     "country": "Singapore",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 1.3521,
+    "longitude": 103.8198,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "kumaran-m",
@@ -686,9 +712,10 @@
     "specialty": "Emergency medicine",
     "city": "Doha",
     "country": "Qatar",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 25.2854,
+    "longitude": 51.531,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "lakshmi-m",
@@ -696,9 +723,10 @@
     "specialty": "Cardiology",
     "city": "Milwaukee",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 43.0389,
+    "longitude": -87.9065,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "lakshmi-v",
@@ -706,9 +734,10 @@
     "specialty": "Obstetrics & Gynaecology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "lalithavani-s",
@@ -716,9 +745,10 @@
     "specialty": "Anaesthesia",
     "city": "Boston",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 42.3601,
+    "longitude": -71.0589,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "lt-nirmal-kumar-j",
@@ -726,9 +756,10 @@
     "specialty": "ENT",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "lt-shivakumar-g",
@@ -766,9 +797,10 @@
     "specialty": "Cardiology",
     "city": "Abu Dhabi",
     "country": "United Arab Emirates",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 24.4539,
+    "longitude": 54.3773,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "mythili",
@@ -786,9 +818,10 @@
     "specialty": "Obstetrics & Gynaecology",
     "city": "Dubai",
     "country": "United Arab Emirates",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 25.2048,
+    "longitude": 55.2708,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "mythili-p-c",
@@ -837,9 +870,10 @@
     "specialty": "Orthopaedics",
     "city": "Thirupathi",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.6288,
+    "longitude": 79.4192,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "pakianathan-anthinternal-medicineoorthi",
@@ -867,9 +901,10 @@
     "specialty": "General Medicine",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "prakash",
@@ -898,9 +933,10 @@
     "specialty": "Not specified",
     "city": "Adelaide",
     "country": "Australia",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": -34.9285,
+    "longitude": 138.6007,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "priya-chockalingam",
@@ -908,9 +944,10 @@
     "specialty": "Preventive Cardiology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "priyamalini-p",
@@ -928,9 +965,10 @@
     "specialty": "Family Medicine",
     "city": "Stillwater, OK",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 36.1156,
+    "longitude": -97.0584,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "raajem-s-r",
@@ -938,9 +976,10 @@
     "specialty": "Fertiliy Specialist",
     "city": "Bengaluru",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "raghukumar-t-d",
@@ -948,9 +987,10 @@
     "specialty": "Pulmonologist",
     "city": "Pittsburgh",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 40.4406,
+    "longitude": -79.9959,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "raghurajan",
@@ -998,9 +1038,10 @@
     "specialty": "Ophthalmology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "ramesh",
@@ -1028,9 +1069,10 @@
     "specialty": "Pathology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "renukadevi-m-r",
@@ -1038,9 +1080,10 @@
     "specialty": "Physiology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "revathi-m",
@@ -1108,9 +1151,10 @@
     "specialty": "Ophthalmology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "sangeetha-prabakaran",
@@ -1118,9 +1162,10 @@
     "specialty": "Surgical Oncology",
     "city": "Albuquerque",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 35.0844,
+    "longitude": -106.6504,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "sangeetha-s",
@@ -1128,9 +1173,10 @@
     "specialty": "Not specified",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "sankardass",
@@ -1158,9 +1204,10 @@
     "specialty": "Neurosurgery",
     "city": "Orlando",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 28.5383,
+    "longitude": -81.3792,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "sarvari-y-v",
@@ -1168,9 +1215,10 @@
     "specialty": "Heme Oncolcogy",
     "city": "Houston",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 29.7604,
+    "longitude": -95.3698,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "satheesh-r",
@@ -1178,9 +1226,10 @@
     "specialty": "Radiology",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "sathiya",
@@ -1248,9 +1297,10 @@
     "specialty": "Orthopedics",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "senthilrani-n",
@@ -1308,9 +1358,10 @@
     "specialty": "Not specified",
     "city": "Chennai",
     "country": "India",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "sivasilam",
@@ -1338,9 +1389,10 @@
     "specialty": "Pediatrics",
     "city": "Dallas",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 32.7767,
+    "longitude": -96.797,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "sridhar-k",
@@ -1368,9 +1420,10 @@
     "specialty": "Rheumatology",
     "city": "Exton",
     "country": "United States",
-    "latitude": null,
-    "longitude": null,
-    "photo": ""
+    "latitude": 40.029,
+    "longitude": -75.62077,
+    "photo": "",
+    "approximateCityPin": true
   },
   {
     "id": "suchitra-g",

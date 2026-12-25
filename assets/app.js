@@ -12,6 +12,10 @@ const elements = {
 const escapeHtml = value => String(value ?? '').replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
 const initials = name => name.split(/\s+/).map(part => part[0]).slice(0, 2).join('').toUpperCase();
 const hasLocation = friend => Number.isFinite(friend.latitude) && Number.isFinite(friend.longitude);
+const nameKey = name => name.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+const duplicateNames = new Set();
+const duplicateLabel = friend => duplicateNames.has(nameKey(friend.name))
+  ? '<p class="friend-role">Shared name · check location</p>' : '';
 const placeText = friend => [friend.city, friend.country].filter(Boolean).join(', ') || 'Location not yet added';
 const avatar = friend => friend.photo
   ? `<span class="avatar"><img src="${escapeHtml(friend.photo)}" alt="" loading="lazy" onerror="this.parentElement.textContent='${initials(friend.name)}'"></span>`
@@ -28,7 +32,7 @@ function popup(friend) {
 }
 
 function friendCard(friend) {
-  const content = `${avatar(friend)}<span class="friend-info"><h3>${escapeHtml(friend.name)}</h3><p class="friend-role">${escapeHtml(friend.specialty)}</p><p class="friend-place">⌖ ${escapeHtml(placeText(friend))}</p></span>`;
+  const content = `${avatar(friend)}<span class="friend-info"><h3>${escapeHtml(friend.name)}</h3>${duplicateLabel(friend)}<p class="friend-role">${escapeHtml(friend.specialty)}</p><p class="friend-place">⌖ ${escapeHtml(placeText(friend))}${friend.approximateCityPin ? ' · City centre' : ''}</p></span>`;
   return hasLocation(friend)
     ? `<button class="friend-card" type="button" data-id="${escapeHtml(friend.id)}" aria-label="Show ${escapeHtml(friend.name)} on map">${content}<span class="card-arrow" aria-hidden="true">›</span></button>`
     : `<article class="friend-card is-unmapped">${content}</article>`;
@@ -192,8 +196,14 @@ function clearFilters() { elements.search.value = ''; elements.specialty.value =
 
 async function start() {
   try {
-    const response = await fetch('data/friends.json?v=5'); if (!response.ok) throw new Error();
+    const response = await fetch('data/friends.json?v=6'); if (!response.ok) throw new Error();
     state.friends = await response.json(); state.filtered = state.friends;
+    const seenNames = new Set();
+    for (const friend of state.friends) {
+      const key = nameKey(friend.name);
+      if (seenNames.has(key)) duplicateNames.add(key);
+      seenNames.add(key);
+    }
     fillSelect(elements.specialty, state.friends.map(friend => friend.specialty).filter(Boolean));
     fillSelect(elements.country, state.friends.map(friend => friend.country).filter(Boolean));
     document.querySelector('#friend-count').textContent = state.friends.length;
